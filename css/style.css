@@ -1,20 +1,23 @@
 /* importando a fonte da pasta fonts */
 @font-face {
-                  font-family: pastel;
-                  src: url(../Projeto-HD/fonts/Quicksand-Light.ttf);
+                  font-family: Quicksand-Light;
+                  src: url(../fonts/static/Quicksand-Light.ttf);;
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: pastel;
+    font-family: Quicksand-Light;
 }
 
 :root{
                   --color-light: #f4f4f4;
                   --color-dark: #333333;
-                  --color-orange: #ff6600;            
+                  --color-orange: #ff6600;
+                  --spacing-sm: 10px;
+                  --spacing-md: 20px;
+                  --spacing-lg: 30px;      
 }
 html{
     scroll-behavior: smooth;
@@ -33,12 +36,63 @@ a:hover{
                   color: var(--color-orange);
 }
 .hero{
-                  background-image: url(../Projeto-HD/images/motos/banner.jpg);
+                  padding-inline: var(--spacing-md);
+                  background-image: linear-gradient(to top,rgba(0, 0, 0, .8),rgba(0, 0, 0, .4)),
+                  url(../Projeto-HD/images/motos/banner.jpg);
                   background-repeat: no-repeat;
                   background-size: cover;
                   background-position: 50%;
                   color: var(--color-light);
+                  height: 100vh;
+                  text-align: center;
 
+}
+
+.header-hero {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu-list {
+    display: flex;
+    gap: var(--spacing-md);
+
+
+}
+
+.cta {
+   
+    height: calc(100vh - 100px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md)
+}
+
+.cta h2 {
+    font-size: 10vmin;
+    text-wrap: balance;
+}
+
+
+.cta p {
+    width: 70%;
+    line-height: 1.6;
+    text-wrap: balance; ;
+}
+
+.btn {
+    border: 2px solid var(--color-orange);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border-radius: 80px;
+    background-color: var(--color-orange);
+    transition: .5;
+}
+.btn:hover{
+    background-color: transparent;
 }
 
 section {
